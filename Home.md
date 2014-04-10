@@ -1,0 +1,1 @@
+Welcome to the native2ascii wiki!
