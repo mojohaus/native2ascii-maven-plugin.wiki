@@ -1,4 +1,4 @@
-1. Download [zipped current mileston version 2.0-M1](https://github.com/dmatej/native2ascii/archive/v2.0-M1.zip)
+1. Download [zipped current milestone version 2.0-M1](https://github.com/dmatej/native2ascii/archive/v2.0-M1.zip)
 
       `wget https://github.com/dmatej/native2ascii/archive/v2.0-M1.zip native2ascii-v2.0-M1.zip`
 
