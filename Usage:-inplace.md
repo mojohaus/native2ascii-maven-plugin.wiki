@@ -12,7 +12,7 @@ Note, that this target is not covered by eclipse lifecycle.
             </goals>
             <phase>process-resources</phase><!-- default -->
             <configuration>
-              <dir>${project.build.testOutputDirectory}/localized.properties</dir><!-- must be set -->
+              <dir>${project.build.testOutputDirectory}/localized</dir><!-- must be set -->
               <encoding>${project.build.sourceEncoding}</encoding><!-- default -->
               <includes>
                 <include>**/*.properties</include><!-- default -->
