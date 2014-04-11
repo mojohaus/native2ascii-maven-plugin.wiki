@@ -9,7 +9,7 @@
             <goals>
               <goal>resources</goal>
             </goals>
-            <phase>process-resources</phase>
+            <phase>process-resources</phase><!-- default -->
             <configuration>
               <srcDir>src/main/native2ascii</srcDir><!-- default -->
               <targetDir>${project.build.outputDirectory}</targetDir><!-- default -->
